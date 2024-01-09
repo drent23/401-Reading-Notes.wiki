@@ -1,0 +1,13 @@
+# Cloud Security Principles and Frameworks [AWS Architecture Blog - Compute Abstractions on AWS: A Visual Story](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)
+
+## Explain the levels of abstraction in AWS to someone without a technical background.
+- AWS abstraction levels can be considered various ways, and degrees or extents, in which "heavy lifting" is unburdened from the shoulders of users. If I had to put it in an analogy, I would use building a house.  AWS offers IaaS, or Infrastructure as a Service, such as datacenters and countless servers that could mimic the concrete slab and framing of homes. PaaS, or Platform as a Service, like EC2 could be considered the flooring, sheetrock, and tiles that are tied to the infrastructure and hold the more finished, complex pieces. Lastly, services like DynamoDB, Lambda, and, more recently, AI & ML are the "smart" features of the home that connect everything until it seems almost effortless, the finishing touches if you will. 
+
+## What are the control plane and data plane responsible for in container abstraction?
+- A container abstraction's control plane is responsible for exposing the API and interfaces to define, deploy, and lifecycle containers. This is also sometimes referred to as the container orchestration layer. The data plane that is responsible for providing processing, storage, memory, and network capacity optimal operation and network connectivity. Source: (https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)
+
+## Where does AWS Lambda fall in the layers of abstraction and what makes it so special?
+- AWS Lambda falls in the function abstraction layer. Lambda is an "event-driven model that can trigger a Lambda function upon an event in another AWS service. The key point about Lambda is that you don’t have to manage the infrastructure underneath the function you are running. No need to track the status of the physical hosts, no need to track the capacity of the fleet, no need to patch the OS where the function will be running. In a nutshell, no need to spend time and money on the undifferentiated heavy lifting." Source: (https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)
+
+## Things I want to know more about
+- I'm excited to learn as much as possible about AWS Cloud Practitioner and Solutions Architect certifications in the next year! 
