@@ -5,7 +5,7 @@
 - "One of its major advantages is that it uses encrypted communication with the command-and-control server and made it difficult to detect its traffic, especially in large networks." (Source: https://www.bleepingcomputer.com/news/security/powershell-empire-framework-is-no-longer-maintained/)
 
 ## What are some of the APT groups that have been known to use PS Empire and into which step of the Cyber Kill Chain does the use of PS Empire fall?
-- "APT group Hades used Empire in its Olympic Destroyer campaign during the 2018 edition of the Winter Olympics in South Korea, and, at the end of 2018, the FIN7 cybercrime group also used the Empire framework, not just on the Cobalt Strike threat emulation software." (Source: https://www.bleepingcomputer.com/news/security/powershell-empire-framework-is-no-longer-maintained/)
+- "APT group Hades used Empire in its Olympic Destroyer campaign during the 2018 edition of the Winter Olympics in South Korea, and, at the end of 2018, the FIN7 cybercrime group also used the Empire framework, not just on the Cobalt Strike threat emulation software." (Source: https://www.bleepingcomputer.com/news/security/powershell-empire-framework-is-no-longer-maintained/). I believe PS Empire falls into the Command-and-Control step of the cyber kill chain. 
 
 ## What are the four main components needed to pull off an attack using PS Empire?
 1. Listener: the listener is a process which listens for a connection from the machine we are attacking. This helps Empire send the loot back to the attacker’s computer.
